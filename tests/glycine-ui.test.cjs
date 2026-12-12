@@ -111,8 +111,8 @@ for (const lang of ['en', 'fr']) {
       assert.match(stack, new RegExp(`<b>4\\.5</b> g ${lang === 'fr' ? 'de ' : ''}glycine`));
       assert.match(stack, /Powder brand 3/);
       assert.match(stack, /Capsule brand 1\.5/);
-      assert.match(stack, /€0\.63/);
-      assert.match(stack, /€18\.90/);
+      assert.match(stack, lang === 'fr' ? /0,63\u00a0€/ : /€0\.63/);
+      assert.match(stack, lang === 'fr' ? /18,90\u00a0€/ : /€18\.90/);
       assert.match(stack, lang === 'fr' ? /pas de recommandation quotidienne/ : /not a recommended daily intake/);
       assert.doesNotMatch(stack, /fit-(?:ok|low|high|over)|doselegend/);
       assertFiniteHTML(stack);
@@ -215,4 +215,31 @@ test('every published glycine format renders complete cards and details in both 
       assert.doesNotMatch(detail, /doselegend|fit-ok|fit-high/);
     }
   }
+});
+
+test('price checks are variant-specific on cards and in side-by-side comparisons', () => {
+  const products = fixtures();
+  products[0].verification = {price_checked_on:'2026-10-09', price_source_url:'https://example.org/a?x=1&pack=400'};
+  products[0].price_eur = 116.95;
+  products[1].verification = {checked_on:'2026-10-11', label_checked_on:'2026-10-12'};
+  products[2].verification = {price_checked_on:'2026-10-13', price_source_url:'javascript:alert(1)'};
+  const ui = loadApp({products, lang:'fr'});
+  ui.element('sort').value = 'recent';
+  ui.run('render()');
+  const grid = ui.element('grid').innerHTML;
+  assert.match(grid, /Creatine powder[\s\S]*Glycine powder[\s\S]*Glycine capsules/);
+  assert.match(grid, /116,95\u00a0€/);
+  assert.doesNotMatch(grid, /javascript:|2026-10-1[12]/);
+  ui.run('toggleCompare("glycine-powder"); toggleCompare("glycine-capsules"); openCompare()');
+  for (const html of [grid, ui.element('modalbox').innerHTML]) {
+    assert.match(html, /<time datetime="2026-10-09">Prix relevé le 09\/10\/2026<\/time>/);
+    assert.match(html, /href="https:\/\/example\.org\/a\?x=1&amp;pack=400"/);
+    assert.match(html, /Date du relevé inconnue/);
+    assertFiniteHTML(html);
+  }
+  ui.run('closeModal(); setLang("en"); openCompare()');
+  assert.match(ui.element('modalbox').innerHTML, /Price checked 2026-10-09/);
+  assert.match(ui.element('modalbox').innerHTML, /Price check date unknown/);
+  ui.run('closeModal(); P[0].scores.red_card=true; render()');
+  assert.doesNotMatch(ui.element('grid').innerHTML, /example\.org/);
 });

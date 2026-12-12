@@ -50,6 +50,7 @@ en: {
   stackBtn: n => `my stack (${n})`,
   stackBtnTitle: "everything you'd take per day, summed nutrient by nutrient and checked against the EU limits — and your bands, with a profile",
   sortScore: "sort: best score", sortFit: "sort: best fit for me",
+  sortRecent: "sort: latest price checks",
   sortValue: "sort: best value (€ / active)", sortPrice: "sort: price, low → high",
   sortBrand: "sort: brand a–z",
 
@@ -237,7 +238,7 @@ en: {
   btnDetails: "details", btnCompare: "+ compare", btnCompared: "✓ added",
   btnStack: "+ stack", btnStacked: "✓ stacked",
   btnStackTitle: "add to your daily stack — combined doses are checked against the EU limits",
-  btnBuy: "buy ↗", btnBuyTitle: "direct product page — n3gh has no affiliation and earns nothing",
+  btnBuy: "product page ↗︎", btnBuyTitle: "direct product page — n3gh has no affiliation and earns nothing",
   perDayShort: (c,d) => `${c}/day · ~${d} days`,
   confTitle: c => `data confidence: ${c}`,
   redCardBanner: subs => `🟥 red card · banned: ${subs}`,
@@ -257,16 +258,17 @@ en: {
 
   cmp: {
     title: "Side-by-side", score: "score", composition: "composition & efficacy",
-    purity: "purity & additives", transparency: "transparency & testing", price: "price",
+    purity: "purity & additives", transparency: "transparency & testing", price: "price", priceCheck: "price check",
     costDay: "cost / day", daysPack: "days per pack", form: "form", actives: "daily actives",
     doseVsNeeds: "dose vs your needs", additives: "additives", certifications: "certifications",
     watchouts: "watch-outs", none: "None",
-    footnote: snap => `Green = best of the selection. Prices were recorded on different dates; see each product’s source & verification section. Promotions can change the comparison.`
+    footnote: snap => `Green = best of the selection. Prices are not live. Dates may differ or be missing. Check promotions and shipping at the source.`
   },
 
   verification: {
     title: "source & verification", source: "source link", label: "label fields", price: "price / variant",
     openSource: "product source", openLabel: "label source", openPrice: "price source",
+    priceRecorded: date => `Price checked ${date}`, noPriceDate: "Price check date unknown",
     checkedOn: date => `reviewed ${date}`, notRechecked: "not rechecked",
     accessNote: "An accessible link does not validate its label or price. A field review applies only to the scope listed below, not to the full formula, additives or certificates.",
     availability: "availability at check", availabilityStates: {InStock:"in stock at source check", OutOfStock:"out of stock at source check"},
@@ -305,7 +307,7 @@ en: {
     guidance: " Guidance for healthy adults — not medical advice.",
     builtIn: (amt,unit) => `+ built-in: ${amt} ${unit} / day — counted in your stack totals`,
     btnInStack: "✓ in your stack", btnAddStack: "+ add to my stack",
-    btnBuyLong: "buy — direct product page ↗", noAffiliation: "no affiliation, n3gh earns nothing",
+    btnBuyLong: "view product page ↗︎", noAffiliation: "no affiliation, n3gh earns nothing",
     reviewFlag: r => `✓ “${r.string}” — ${T("detail").verdictLabel(r.verdict)}${r.note?` · ${r.note}`:""}${r.reviewed_on?` · reviewed ${r.reviewed_on}`:""}`,
     redCardLong: subs => `🟥 red card — contains a substance banned or restricted by EU / FDA / WHO: ${subs}. Score forced to 0.`,
     footnote: v => `Scored with methodology v${v} from the public label and brand documents — not from independent lab testing. Not medical advice.`
@@ -409,6 +411,7 @@ fr: {
   stackBtn: n => `ma routine (${n})`,
   stackBtnTitle: "tout ce que vous prendriez par jour, additionné nutriment par nutriment et confronté aux limites européennes — et à vos fourchettes, avec un profil",
   sortScore: "tri : meilleur score", sortFit: "tri : me convient le mieux",
+  sortRecent: "tri : relevés de prix les plus récents",
   sortValue: "tri : meilleur rapport (€ / actif)", sortPrice: "tri : prix croissant",
   sortBrand: "tri : marque a–z",
 
@@ -597,7 +600,7 @@ fr: {
   btnDetails: "détails", btnCompare: "+ comparer", btnCompared: "✓ ajouté",
   btnStack: "+ routine", btnStacked: "✓ ajouté",
   btnStackTitle: "ajouter à votre routine quotidienne — les doses cumulées sont confrontées aux limites européennes",
-  btnBuy: "acheter ↗", btnBuyTitle: "page produit directe — n3gh n'a aucune affiliation et ne gagne rien",
+  btnBuy: "fiche produit ↗︎", btnBuyTitle: "page produit directe — n3gh n'a aucune affiliation et ne gagne rien",
   perDayShort: (c,d) => `${c}/jour · ~${d} jours`,
   confTitle: c => `fiabilité des données : ${c}`,
   redCardBanner: subs => `🟥 carton rouge · interdit : ${subs}`,
@@ -617,16 +620,17 @@ fr: {
 
   cmp: {
     title: "Comparaison", score: "score", composition: "composition & efficacité",
-    purity: "pureté & additifs", transparency: "transparence & tests", price: "prix",
+    purity: "pureté & additifs", transparency: "transparence & tests", price: "prix", priceCheck: "relevé du prix",
     costDay: "coût / jour", daysPack: "jours par pack", form: "forme", actives: "actifs journaliers",
     doseVsNeeds: "dose vs vos besoins", additives: "additifs", certifications: "certifications",
     watchouts: "points de vigilance", none: "Aucun",
-    footnote: snap => `Vert = le meilleur de la sélection. Les prix ont des dates de relevé différentes : consultez « source & vérification » sur chaque fiche. Les promotions peuvent modifier la comparaison.`
+    footnote: snap => `Vert = le meilleur de la sélection. Les prix ne sont pas en temps réel. Les dates peuvent différer ou manquer. Vérifiez les promotions et les frais de port à la source.`
   },
 
   verification: {
     title: "source & vérification", source: "lien source", label: "champs d’étiquette", price: "prix / variante",
-    openSource: "fiche source", openLabel: "source étiquette", openPrice: "source prix",
+    openSource: "fiche source", openLabel: "source étiquette", openPrice: "source du prix",
+    priceRecorded: date => `Prix relevé le ${date}`, noPriceDate: "Date du relevé inconnue",
     checkedOn: date => `revu le ${date}`, notRechecked: "non revérifié",
     accessNote: "Un lien accessible ne valide ni l’étiquette ni le prix. Une revue de champs porte uniquement sur le périmètre indiqué ci-dessous, pas sur la formule entière, les additifs ou les certificats.",
     availability: "disponibilité au contrôle", availabilityStates: {InStock:"en stock lors du contrôle source", OutOfStock:"rupture de stock lors du contrôle source"},
@@ -665,7 +669,7 @@ fr: {
     guidance: " Recommandations pour adultes en bonne santé — ne constitue pas un avis médical.",
     builtIn: (amt,unit) => `+ intégré : ${amt} ${unit} / jour — comptabilisé dans les totaux de votre routine`,
     btnInStack: "✓ dans votre routine", btnAddStack: "+ ajouter à ma routine",
-    btnBuyLong: "acheter — page produit directe ↗", noAffiliation: "aucune affiliation, n3gh ne gagne rien",
+    btnBuyLong: "voir la fiche produit ↗︎", noAffiliation: "aucune affiliation, n3gh ne gagne rien",
     reviewFlag: r => `✓ « ${r.string} » — ${T("detail").verdictLabel(r.verdict)}${r.note?` · ${r.note}`:""}${r.reviewed_on?` · vérifié le ${r.reviewed_on}`:""}`,
     redCardLong: subs => `🟥 carton rouge — contient une substance interdite ou restreinte par l'UE / la FDA / l'OMS : ${subs}. Score ramené à 0.`,
     footnote: v => `Noté avec la méthodologie v${v} à partir de l'étiquette publique et des documents de la marque — pas d'analyses en laboratoire indépendant. Ne constitue pas un avis médical.`
