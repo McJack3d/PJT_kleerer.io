@@ -18,13 +18,13 @@ const N3GH_DATA = {
   "snapshot": "2026-07",
   "region": "EU/FR",
   "currency": "EUR",
-  "generated": "2026-10-13",
-  "n_products": 753,
+  "generated": "2026-12-21",
+  "n_products": 755,
   "n_categories": 26,
   "n_red_cards": 1,
   "n_source_checks": 696,
-  "n_label_checks": 515,
-  "n_price_checks": 577,
+  "n_label_checks": 517,
+  "n_price_checks": 579,
   "n_withheld_for_review": 83,
   "botanical_categories": [
    "ashwagandha",
@@ -3656,10 +3656,10 @@ const N3GH_DATA = {
     "std": 0.265,
     "std_label": "€ / 600 mg extract",
     "days_per_pack": 30,
-    "price_tier": 3
+    "price_tier": 2
    },
    "label_hash": "9a7b3bace425",
-   "rank_in_category": 5
+   "rank_in_category": 6
   },
   {
    "category": "fenugreek",
@@ -3741,7 +3741,7 @@ const N3GH_DATA = {
     "price_tier": 1
    },
    "label_hash": "714a80e356d7",
-   "rank_in_category": 4
+   "rank_in_category": 5
   },
   {
    "category": "fenugreek",
@@ -3919,10 +3919,10 @@ const N3GH_DATA = {
     "std": 0.372,
     "std_label": "€ / 600 mg extract",
     "days_per_pack": 10,
-    "price_tier": 5
+    "price_tier": 3
    },
    "label_hash": "bd492c80207b",
-   "rank_in_category": 3
+   "rank_in_category": 4
   },
   {
    "category": "fenugreek",
@@ -4008,10 +4008,10 @@ const N3GH_DATA = {
     "std": 0.325,
     "std_label": "€ / 600 mg extract",
     "days_per_pack": 20,
-    "price_tier": 4
+    "price_tier": 3
    },
    "label_hash": "d8373179fc7c",
-   "rank_in_category": 2
+   "rank_in_category": 3
   },
   {
    "category": "zma",
@@ -7048,6 +7048,204 @@ const N3GH_DATA = {
    },
    "label_hash": "ab67b695b556",
    "rank_in_category": 4
+  },
+  {
+   "certifications": [],
+   "coa_published": false,
+   "third_party_cert": false,
+   "branded_ingredient": null,
+   "full_label": true,
+   "confidence": "medium",
+   "flags": [
+    "1 000 µg/j de biotine : risque d’interférence avec certaines analyses sanguines."
+   ],
+   "ean": "0033984003101",
+   "url": "https://www.solgar.fr/vitamine-b8-biotine.html?options=Quantit%C3%A9%2FVolume_50+g%C3%A9lules+v%C3%A9g%C3%A9tales",
+   "category": "biotin",
+   "brand": "Solgar",
+   "name": "Vitamine B8 (Biotine)",
+   "variant": "gélules végétales · 50",
+   "price_eur": 16.9,
+   "units_pack": 50,
+   "unit_name": "gélule",
+   "units_per_day": 1,
+   "active_per_unit": 1000,
+   "active_unit": "µg biotin",
+   "form": "D-biotine (vitamine B8)",
+   "additives": [
+    "phosphate dicalcique",
+    "cellulose microcristalline",
+    "gélule végétale (hydroxypropylméthylcellulose)",
+    "acides gras",
+    "sels de magnésium d’acides gras"
+   ],
+   "notes": "1 000 µg par gélule et par portion journalière déclarée (2 000 % des AR).",
+   "price_note": "Offre fabricant observée le 2026-12-21 ; hors livraison.",
+   "price_context": {
+    "kind": "observed_offer",
+    "checked_on": "2026-12-21",
+    "source_url": "https://www.solgar.fr/vitamine-b8-biotine.html?options=Quantit%C3%A9%2FVolume_50+g%C3%A9lules+v%C3%A9g%C3%A9tales"
+   },
+   "id": "solgar-vitamine-b8-biotine-gelules-vegetales-50",
+   "form_tier": 18,
+   "form_note": "D-biotin — one form, no meaningful differences between products.",
+   "dose_tier": 14,
+   "dose_note": "1000 µg/day — above any need; lab interference possible from ~1,000 µg.",
+   "purity_tags": [
+    "bulking_filler",
+    "bulking_filler"
+   ],
+   "additives_detail": [
+    "phosphate dicalcique",
+    "cellulose microcristalline",
+    "gélule végétale (hydroxypropylméthylcellulose)",
+    "acides gras",
+    "sels de magnésium d’acides gras"
+   ],
+   "banned": [],
+   "transparency": {
+    "coa_published": false,
+    "third_party_cert": false,
+    "branded_ingredient": null,
+    "full_label": true
+   },
+   "review_pending": [],
+   "reviewed": [],
+   "provenance": {
+    "country": "USA",
+    "zone": "EXTRA_EU",
+    "malus": 3,
+    "basis": "brand_estimate"
+   },
+   "verification": {
+    "checked_on": null,
+    "source_status": "not_checked",
+    "source_reachable": false,
+    "review_notes": [],
+    "pending_fields": [],
+    "label_checked_on": "2026-12-21",
+    "label_scope": "Étiquette fabricant : forme de la vitamine B8, quantité par gélule, portion journalière, conditionnement et ingrédients non actifs.",
+    "label_source_url": "https://www.solgar.fr/vitamine-b8-biotine.html?options=Quantit%C3%A9%2FVolume_50+g%C3%A9lules+v%C3%A9g%C3%A9tales",
+    "price_checked_on": "2026-12-21",
+    "price_source_url": "https://www.solgar.fr/vitamine-b8-biotine.html?options=Quantit%C3%A9%2FVolume_50+g%C3%A9lules+v%C3%A9g%C3%A9tales",
+    "price_scope": "Prix fabricant pour cette variante, en EUR, hors livraison."
+   },
+   "scores": {
+    "form": 18,
+    "dose": 14,
+    "purity": 26,
+    "transparency": 4,
+    "total": 62,
+    "grade": "C",
+    "red_card": false,
+    "banned_substances": []
+   },
+   "value": {
+    "cost_per_day": 0.338,
+    "std": 0.338,
+    "std_label": "€ / day",
+    "days_per_pack": 50,
+    "price_tier": 3
+   },
+   "label_hash": "44c8c85dcffa",
+   "rank_in_category": 7
+  },
+  {
+   "certifications": [],
+   "coa_published": false,
+   "third_party_cert": false,
+   "branded_ingredient": null,
+   "full_label": true,
+   "confidence": "medium",
+   "flags": [],
+   "ean": null,
+   "url": "https://www.naturaforce.com/products/fenugrec-bio-en-gelules",
+   "category": "fenugreek",
+   "brand": "Natura Force",
+   "name": "Fenugrec Bio en gélules",
+   "variant": "gélules · 90",
+   "price_eur": 19.9,
+   "units_pack": 90,
+   "unit_name": "gélule",
+   "units_per_day": 3,
+   "active_per_unit": 132,
+   "active_unit": "mg extrait",
+   "form": "Extrait de graines de fenugrec bio (Trigonella foenum-graecum L.) 8:1, titré à 40 % minimum de saponines",
+   "additives": [
+    "gélule végétale (hypromellose)",
+    "farine de coco bio"
+   ],
+   "notes": "396 mg d’extrait pour 3 gélules.",
+   "price_note": "Offre fabricant observée le 2026-12-21 ; hors livraison.",
+   "price_context": {
+    "kind": "observed_offer",
+    "checked_on": "2026-12-21",
+    "source_url": "https://www.naturaforce.com/products/fenugrec-bio-en-gelules"
+   },
+   "id": "natura-force-fenugrec-bio-en-gelules-gelules-90",
+   "form_tier": 16,
+   "form_note": "Standardised seed extract.",
+   "dose_tier": 15,
+   "dose_note": "396 mg/day — below the studied range.",
+   "purity_tags": [],
+   "additives_detail": [
+    "gélule végétale (hypromellose)",
+    "farine de coco bio"
+   ],
+   "banned": [],
+   "transparency": {
+    "coa_published": false,
+    "third_party_cert": false,
+    "branded_ingredient": null,
+    "full_label": true
+   },
+   "review_pending": [],
+   "reviewed": [
+    {
+     "string": "farine de coco bio",
+     "verdict": "neutral",
+     "note": "coconut flour, food ingredient",
+     "reviewed_on": "2026-09-06"
+    }
+   ],
+   "provenance": {
+    "country": null,
+    "zone": "UNKNOWN",
+    "malus": 0,
+    "basis": "unknown"
+   },
+   "verification": {
+    "checked_on": null,
+    "source_status": "not_checked",
+    "source_reachable": false,
+    "review_notes": [],
+    "pending_fields": [],
+    "label_checked_on": "2026-12-21",
+    "label_scope": "Étiquette fabricant : forme, quantité journalière d’extrait, portion, conditionnement et ingrédients non actifs.",
+    "label_source_url": "https://www.naturaforce.com/products/fenugrec-bio-en-gelules",
+    "price_checked_on": "2026-12-21",
+    "price_source_url": "https://www.naturaforce.com/products/fenugrec-bio-en-gelules",
+    "price_scope": "Prix fabricant pour cette variante, en EUR, hors livraison."
+   },
+   "scores": {
+    "form": 16,
+    "dose": 15,
+    "purity": 30,
+    "transparency": 4,
+    "total": 65,
+    "grade": "B",
+    "red_card": false,
+    "banned_substances": []
+   },
+   "value": {
+    "cost_per_day": 0.663,
+    "std": 1.005,
+    "std_label": "€ / 600 mg extract",
+    "days_per_pack": 30,
+    "price_tier": 5
+   },
+   "label_hash": "d65ac4929fb1",
+   "rank_in_category": 2
   },
   {
    "category": "collagen",
@@ -32765,10 +32963,10 @@ const N3GH_DATA = {
     "std": 0.63,
     "std_label": "€ / day",
     "days_per_pack": 30,
-    "price_tier": 4
+    "price_tier": 5
    },
    "label_hash": "0976ba602ea2",
-   "rank_in_category": 7
+   "rank_in_category": 8
   },
   {
    "brand": "BioTechUSA",
@@ -34665,7 +34863,7 @@ const N3GH_DATA = {
     "price_tier": 2
    },
    "label_hash": "088098f58fff",
-   "rank_in_category": 13
+   "rank_in_category": 14
   },
   {
    "brand": "Myvitamins (Myprotein)",
@@ -36521,7 +36719,7 @@ const N3GH_DATA = {
     "price_tier": 1
    },
    "label_hash": "5e954eb7cd4c",
-   "rank_in_category": 12
+   "rank_in_category": 13
   },
   {
    "brand": "Bulk",
@@ -41315,7 +41513,7 @@ const N3GH_DATA = {
     "price_tier": 1
    },
    "label_hash": "7f07d84d4426",
-   "rank_in_category": 8
+   "rank_in_category": 9
   },
   {
    "category": "collagen",
@@ -69288,7 +69486,7 @@ const N3GH_DATA = {
     "price_tier": 3
    },
    "label_hash": "daf393b8f91d",
-   "rank_in_category": 11
+   "rank_in_category": 12
   },
   {
    "category": "biotin",
@@ -69378,7 +69576,7 @@ const N3GH_DATA = {
     "price_tier": 2
    },
    "label_hash": "84f6ed499bc9",
-   "rank_in_category": 9
+   "rank_in_category": 10
   },
   {
    "category": "biotin",
@@ -69655,7 +69853,7 @@ const N3GH_DATA = {
     "price_tier": 2
    },
    "label_hash": "5341f0bc5e7b",
-   "rank_in_category": 10
+   "rank_in_category": 11
   },
   {
    "category": "folate",

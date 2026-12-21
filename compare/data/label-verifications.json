@@ -34933,6 +34933,95 @@
       },
       "pending_fields": [],
       "review_notes": []
+    },
+    "solgar-vitamine-b8-biotine-gelules-vegetales-50": {
+      "label": {
+        "checked_on": "2026-12-21",
+        "source_url": "https://www.solgar.fr/vitamine-b8-biotine.html?options=Quantit%C3%A9%2FVolume_50+g%C3%A9lules+v%C3%A9g%C3%A9tales",
+        "scope": "Étiquette fabricant : forme de la vitamine B8, quantité par gélule, portion journalière, conditionnement et ingrédients non actifs.",
+        "fields": {
+          "units_pack": 50,
+          "units_per_day": 1,
+          "active_per_unit": 1000,
+          "form": "D-biotine (vitamine B8)",
+          "additives": [
+            "phosphate dicalcique",
+            "cellulose microcristalline",
+            "gélule végétale (hydroxypropylméthylcellulose)",
+            "acides gras",
+            "sels de magnésium d’acides gras"
+          ],
+          "active_unit": "µg biotin"
+        },
+        "product_identity": {
+          "brand": "Solgar",
+          "name": "Vitamine B8 (Biotine)",
+          "variant": "gélules végétales · 50",
+          "url": "https://www.solgar.fr/vitamine-b8-biotine.html?options=Quantit%C3%A9%2FVolume_50+g%C3%A9lules+v%C3%A9g%C3%A9tales",
+          "pack_g": null,
+          "units_pack": 50,
+          "ean": "0033984003101"
+        }
+      },
+      "price": {
+        "checked_on": "2026-12-21",
+        "source_url": "https://www.solgar.fr/vitamine-b8-biotine.html?options=Quantit%C3%A9%2FVolume_50+g%C3%A9lules+v%C3%A9g%C3%A9tales",
+        "scope": "Prix fabricant pour cette variante, en EUR, hors livraison.",
+        "product_identity": {
+          "brand": "Solgar",
+          "name": "Vitamine B8 (Biotine)",
+          "variant": "gélules végétales · 50",
+          "url": "https://www.solgar.fr/vitamine-b8-biotine.html?options=Quantit%C3%A9%2FVolume_50+g%C3%A9lules+v%C3%A9g%C3%A9tales",
+          "pack_g": null,
+          "units_pack": 50,
+          "ean": "0033984003101"
+        },
+        "variant": "gélules végétales · 50",
+        "price_eur": 16.9
+      }
+    },
+    "natura-force-fenugrec-bio-en-gelules-gelules-90": {
+      "label": {
+        "checked_on": "2026-12-21",
+        "source_url": "https://www.naturaforce.com/products/fenugrec-bio-en-gelules",
+        "scope": "Étiquette fabricant : forme, quantité journalière d’extrait, portion, conditionnement et ingrédients non actifs.",
+        "fields": {
+          "units_pack": 90,
+          "units_per_day": 3,
+          "active_per_unit": 132,
+          "form": "Extrait de graines de fenugrec bio (Trigonella foenum-graecum L.) 8:1, titré à 40 % minimum de saponines",
+          "additives": [
+            "gélule végétale (hypromellose)",
+            "farine de coco bio"
+          ],
+          "active_unit": "mg extrait"
+        },
+        "product_identity": {
+          "brand": "Natura Force",
+          "name": "Fenugrec Bio en gélules",
+          "variant": "gélules · 90",
+          "url": "https://www.naturaforce.com/products/fenugrec-bio-en-gelules",
+          "pack_g": null,
+          "units_pack": 90,
+          "ean": null
+        }
+      },
+      "price": {
+        "checked_on": "2026-12-21",
+        "source_url": "https://www.naturaforce.com/products/fenugrec-bio-en-gelules",
+        "scope": "Prix fabricant pour cette variante, en EUR, hors livraison.",
+        "product_identity": {
+          "brand": "Natura Force",
+          "name": "Fenugrec Bio en gélules",
+          "variant": "gélules · 90",
+          "url": "https://www.naturaforce.com/products/fenugrec-bio-en-gelules",
+          "pack_g": null,
+          "units_pack": 90,
+          "ean": null
+        },
+        "variant": "gélules · 90",
+        "price_eur": 19.9
+      }
     }
   },
   "updated_on": "2026-10-09"
