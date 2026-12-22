@@ -1,0 +1,73 @@
+[
+  {
+    "certifications": [],
+    "coa_published": false,
+    "third_party_cert": false,
+    "branded_ingredient": null,
+    "full_label": true,
+    "confidence": "medium",
+    "flags": [
+      "1 000 µg/j de biotine : risque d’interférence avec certaines analyses sanguines."
+    ],
+    "ean": "0033984003101",
+    "url": "https://www.solgar.fr/vitamine-b8-biotine.html?options=Quantit%C3%A9%2FVolume_50+g%C3%A9lules+v%C3%A9g%C3%A9tales",
+    "category": "biotin",
+    "brand": "Solgar",
+    "name": "Vitamine B8 (Biotine)",
+    "variant": "gélules végétales · 50",
+    "price_eur": 16.9,
+    "units_pack": 50,
+    "unit_name": "gélule",
+    "units_per_day": 1,
+    "active_per_unit": 1000,
+    "active_unit": "µg biotin",
+    "form": "D-biotine (vitamine B8)",
+    "additives": [
+      "phosphate dicalcique",
+      "cellulose microcristalline",
+      "gélule végétale (hydroxypropylméthylcellulose)",
+      "acides gras",
+      "sels de magnésium d’acides gras"
+    ],
+    "notes": "1 000 µg par gélule et par portion journalière déclarée (2 000 % des AR).",
+    "price_note": "Offre fabricant observée le 2026-12-21 ; hors livraison.",
+    "price_context": {
+      "kind": "observed_offer",
+      "checked_on": "2026-12-21",
+      "source_url": "https://www.solgar.fr/vitamine-b8-biotine.html?options=Quantit%C3%A9%2FVolume_50+g%C3%A9lules+v%C3%A9g%C3%A9tales"
+    }
+  },
+  {
+    "certifications": [],
+    "coa_published": false,
+    "third_party_cert": false,
+    "branded_ingredient": null,
+    "full_label": true,
+    "confidence": "medium",
+    "flags": [],
+    "ean": null,
+    "url": "https://www.naturaforce.com/products/fenugrec-bio-en-gelules",
+    "category": "fenugreek",
+    "brand": "Natura Force",
+    "name": "Fenugrec Bio en gélules",
+    "variant": "gélules · 90",
+    "price_eur": 19.9,
+    "units_pack": 90,
+    "unit_name": "gélule",
+    "units_per_day": 3,
+    "active_per_unit": 132,
+    "active_unit": "mg extrait",
+    "form": "Extrait de graines de fenugrec bio (Trigonella foenum-graecum L.) 8:1, titré à 40 % minimum de saponines",
+    "additives": [
+      "gélule végétale (hypromellose)",
+      "farine de coco bio"
+    ],
+    "notes": "396 mg d’extrait pour 3 gélules.",
+    "price_note": "Offre fabricant observée le 2026-12-21 ; hors livraison.",
+    "price_context": {
+      "kind": "observed_offer",
+      "checked_on": "2026-12-21",
+      "source_url": "https://www.naturaforce.com/products/fenugrec-bio-en-gelules"
+    }
+  }
+]

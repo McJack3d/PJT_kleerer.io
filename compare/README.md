@@ -2,7 +2,7 @@
 
 **The independent supplement comparator — score the label, price the active.**
 
-First product of the n3gh. roadmap. Every supplement gets a transparent **Health & Compo Score** (0–100, grades A–E) computed from its label and public proofs, a price per gram of *actual* active, a **personalised dosage check** against your own targets, and a **stack builder** (p2, beta) that sums whatever you combine — built-in secondary actives included — and warns when the total quietly crosses an EU upper limit. **753 real products across 26 categories** — whey, creatine, vitamin D3, magnesium, omega-3, multivitamin, zinc, vitamin C, collagen, probiotics, melatonin, glycine, vitamin B12, vitamin K2, B-complex, biotin, folate, iron, potassium, plus four botanicals shown apart in purple (ashwagandha, maca, rhodiola, curcumin) and three testosterone boosters shown in teal (tribulus, fenugreek, ZMA) — EU with a French-market focus, each record retains its own observation dates; the 13 October glycine expansion adds 57 variants from 30 brands ([audit and remaining candidates](AUDIT-GLYCINE-2026-10-13.md)); the earlier French-brand expansion is documented in [its audit](AUDIT-FR-2026-10-09.md). What each one is actually good for, graded on the trials, is on [`evidence/`](evidence/). No sponsors, no affiliate links, no paid placements.
+First product of the n3gh. roadmap. Every supplement gets a transparent **Health & Compo Score** (0–100, grades A–E) computed from its label and public proofs, a price per gram of *actual* active, a **personalised dosage check** against your own targets, and a **stack builder** (p2, beta) that sums whatever you combine — built-in secondary actives included — and warns when the total quietly crosses an EU upper limit. **755 real products across 26 categories** — whey, creatine, vitamin D3, magnesium, omega-3, multivitamin, zinc, vitamin C, collagen, probiotics, melatonin, glycine, vitamin B12, vitamin K2, B-complex, biotin, folate, iron, potassium, plus four botanicals shown apart in purple (ashwagandha, maca, rhodiola, curcumin) and three testosterone boosters shown in teal (tribulus, fenugreek, ZMA) — EU with a French-market focus, each record retains its own observation dates; the 13 October glycine expansion adds 57 variants from 30 brands ([audit and remaining candidates](AUDIT-GLYCINE-2026-10-13.md)); the earlier French-brand expansion is documented in [its audit](AUDIT-FR-2026-10-09.md). What each one is actually good for, graded on the trials, is on [`evidence/`](evidence/). No sponsors, no affiliate links, no paid placements.
 
 ## Run it
 
@@ -100,3 +100,27 @@ n3gh. does not provide medical advice. Supplements are not a substitute for a va
 ## License
 
 MIT — see [LICENSE](../LICENSE) at the repository root. Corrections and pull requests welcome: if a brand disagrees with a score, the fix is the same for everyone — publish better proof.
+## Catalogue expansion workflow
+
+- Discovery produces a private candidate queue. Each candidate must identify a distinct exact
+  product or evidenced pack, a manufacturer label, and a France-market EUR price for that pack.
+- Independent verification checks full ingredients, chemical form, quantities and units,
+  dose basis, pack, and whether the price is current, before handing a batch to integration.
+  Never count a guessed value, absent evidence, a duplicate offer, or unresolved ingredients.
+- Integration runs the same scorer as the live site and leaves the generated files for
+  review. The command does not commit, publish, contact brands or touch the private archive.
+
+With Python 3.9 or later, pass a JSON array of 1–10 objects: `product` (same fields as `data/fr/*.json`),
+`checked_on` (YYYY-MM-DD), `label_url`, `price_url` and `label_scope`. Keep full
+source captures and unsuccessful candidates outside the public repository. Existing
+review ledger rulings are applied; don't add or change a ruling to get a batch to pass.
+
+```bash
+python3 compare/scripts/stage_catalogue.py /path/to/verified.json --batch-name catalogue_YYYYMMDD
+python3 compare/scripts/stage_catalogue.py /path/to/verified.json --batch-name catalogue_YYYYMMDD --out /tmp/nei-staged-new
+```
+
+The first invocation only checks; the second exports three files to a new external staging
+directory. After diff review, copy those exact files onto a dedicated branch and refresh
+the generated pages with `python3 compare/scripts/build_pages.py`. Check the French and
+English category pages, then open a draft PR. Count prepared, merged and visible separately.
